@@ -1,0 +1,6 @@
+{
+  "name": "Norna Eats & Delivery",
+  "description": "Clean minimalist American food delivery marketplace with live Google Maps courier tracking, proximity alerts, and courier tipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
